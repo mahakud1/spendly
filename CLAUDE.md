@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Spendly — a Flask expense tracker (rupee-oriented) built as a step-by-step teaching project. There is no README; the "Step N" markers in `app.py` define the intended build order.
+Spendly — a Flask expense tracker (rupee-oriented) built as a step-by-step teaching project. See `README.md` for status and setup; the "Step N" markers in `app.py` define the intended build order.
 
 ## Commands
 
@@ -73,8 +73,8 @@ spendly/
 |---|---|
 | `GET /` | Implemented — renders `landing.html` |
 | `GET /register` | Implemented — renders `register.html` |
-| `GET /login` | Implemented — renders `login.html` |
-| `GET /logout` | Stub — Step 3 |
+| `GET/POST /login` | Implemented — verifies credentials and sets the session |
+| `GET /logout` | Implemented — clears the session and redirects |
 | `GET /profile` | Stub — Step 4 |
 | `GET /expenses/add` | Stub — Step 7 |
 | `GET /expenses/<id>/edit` | Stub — Step 8 |
